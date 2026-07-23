@@ -1,0 +1,14 @@
+# BUSINESSAI OS CODEOWNERS FILE
+* @businessai-os/architecture-board
+
+# Infrastructure & CI/CD
+/infrastructure/ @businessai-os/devops-team
+/.github/workflows/ @businessai-os/devops-team
+
+# Security & Auth
+/packages/auth/ @businessai-os/security-team
+/apps/api/src/modules/security/ @businessai-os/security-team
+
+# AI Engine & State Machines
+/packages/ai-sdk/ @businessai-os/ai-team
+/apps/ai-gateway/ @businessai-os/ai-team

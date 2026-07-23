@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "Executing Pre-Commit Quality Checks..."
+pnpm type-check
+pnpm lint

@@ -1,0 +1,28 @@
+{
+  "name": "businessai-os",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BusinessAI OS — Enterprise System of Agency",
+  "author": "BusinessAI OS Engineering Team",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "test": "turbo run test",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "db:generate": "pnpm --filter @businessai/database db:generate",
+    "db:migrate": "pnpm --filter @businessai/database db:migrate",
+    "db:studio": "pnpm --filter @businessai/database db:studio"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "turbo": "^2.1.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
